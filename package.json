@@ -1,0 +1,29 @@
+{
+  "name": "markdown-charts",
+  "version": "0.1.0",
+  "description": "Extend marked.js to render Chart.js charts from markdown fenced code blocks.",
+  "keywords": ["markdown", "chart", "chartjs", "marked", "visualization"],
+  "license": "Apache-2.0",
+  "main": "src/renderer.js",
+  "module": "src/renderer.esm.js",
+  "exports": {
+    ".": {
+      "import": "./src/renderer.esm.js",
+      "require": "./src/renderer.js",
+      "default": "./src/renderer.js"
+    }
+  },
+  "browser": "src/renderer.js",
+  "files": ["src/renderer.js", "src/renderer.esm.js", "README.md", "LICENSE"],
+  "sideEffects": false,
+  "peerDependencies": {
+    "marked": ">=4.0.0",
+    "chart.js": ">=4.0.0",
+    "@sgratzl/chartjs-chart-boxplot": ">=4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@sgratzl/chartjs-chart-boxplot": { "optional": true }
+  },
+  "engines": { "node": ">=14.0.0" },
+  "scripts": { "test": "echo 'Open src/index.html in a browser to test.' && exit 0" }
+}
