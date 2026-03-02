@@ -1,6 +1,6 @@
 {
   "name": "markdown-charts",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Extend marked.js to render Chart.js charts from markdown fenced code blocks.",
   "keywords": ["markdown", "chart", "chartjs", "marked", "visualization"],
   "license": "Apache-2.0",
